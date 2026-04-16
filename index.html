@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Course Organizer</title>
+    <link rel="stylesheet" href="./bbbb.css">
+    <!-- responsive -->
+    <style>
+        @media (min-width:362px) and (max-width:391px) {
+
+            ul li {
+                word-spacing: -1%;
+                width: 15%;
+                margin: 0px;
+                border: 1px solid white;
+
+
+                font-size: 10px;
+            }
+
+            ul {
+                width: 100%;
+                white-space: nowrap;
+            }
+
+            nav {
+                margin-left: -5%;
+                word-spacing: 5px;
+            }
+
+            ul a,
+            .b,
+            .c,
+            .d {
+                white-space: nowrap;
+                margin-left: -6px;
+                padding-right: 30px;
+                font-size: 13px;
+            }
+
+            .a a {
+                margin-left: 2%;
+            }
+
+            header {
+                font-size: 13px;
+            }
+
+            .text {
+                border-radius: 20px;
+                margin-left: 2%;
+                margin-right: 2%;
+                font-size: 17px;
+            }
+
+            main h3 {
+                word-spacing: 3px;
+            }
+
+            .courses {
+                padding-left: 35px;
+                padding-right: 0px;
+            }
+
+        }
+
+        @media (min-width:403px) and (max-width:490px) {
+            ul li {
+                word-spacing: -1%;
+                width: 15%;
+                margin: 0px;
+                border: 1px solid white;
+
+
+                font-size: 10px;
+            }
+
+            ul {
+                width: 100%;
+                white-space: nowrap;
+            }
+
+            nav {
+                text-align: center;
+                margin-top: 10%;
+                margin-left: -5%;
+                word-spacing: 5px;
+            }
+
+            ul a,
+            .b,
+            .c,
+            .d {
+                width: 45px;
+                white-space: nowrap;
+                margin-left: -6px;
+                padding-right: 30px;
+                font-size: 15px;
+            }
+
+            .a a {
+                display: contents;
+                text-align: center;
+                font-size: 15px;
+                margin-left: 2%;
+            }
+
+            header {
+                font-size: 15px;
+            }
+
+            .text {
+                border-radius: 20px;
+                margin-left: 2%;
+                margin-right: 2%;
+                font-size: 17px;
+                margin-top: 20%;
+            }
+
+            main h3 {
+                word-spacing: 3px;
+            }
+
+            .courses {
+                padding-left: 35px;
+                padding-right: 60px;
+            }
+
+            .upper {
+                height: 215px;
+            }
+
+            .ppp {
+                font-size: 18px;
+            }
+
+        }
+
+        @media (min-width:391px) and (max-width:403px) {
+            html {
+                width: 103%;
+            }
+
+            ul li {
+                word-spacing: -1%;
+                width: 15%;
+                margin: 0px;
+                border: 1px solid white;
+
+
+                font-size: 10px;
+            }
+
+            ul {
+                width: 100%;
+                white-space: nowrap;
+            }
+
+            nav {
+                margin-top: 10%;
+                margin-left: -5%;
+                word-spacing: 5px;
+            }
+
+            ul a,
+            .b,
+            .c,
+            .d {
+                width: 45px;
+                white-space: nowrap;
+                margin-left: -6px;
+                padding-right: 30px;
+                font-size: 15px;
+            }
+
+            .a a {
+                display: contents;
+                text-align: center;
+                font-size: 15px;
+                margin-left: 2%;
+            }
+
+            header {
+                font-size: 15px;
+            }
+
+            .text {
+                border-radius: 20px;
+                margin-left: 2%;
+                margin-right: 2%;
+                font-size: 17px;
+                margin-top: 20%;
+            }
+
+            main h3 {
+                word-spacing: 3px;
+            }
+
+            .courses {
+                padding-left: 35px;
+                padding-right: 60px;
+            }
+
+            .upper {
+                height: 215px;
+            }
+
+            .ppp {
+                font-size: 18px;
+            }
+
+            footer {
+                bottom: 0px;
+                position: fixed;
+            }
+
+        }
+
+
+
+        @media (min-width:490px) and (max-width:768px) {
+
+            ul li {
+                width: 12%;
+                margin: 3px;
+                border: 1px solid white;
+
+
+                font-size: 10px;
+            }
+
+            ul {
+                width: 100%;
+                white-space: nowrap;
+            }
+
+            nav {
+                margin-top: 5%;
+                margin-left: 5%;
+                word-spacing: 5px;
+            }
+
+            ul a,
+            .b,
+            .c,
+            .d {
+                width: 45px;
+                white-space: nowrap;
+                margin-left: -6px;
+                padding-right: 30px;
+                font-size: 15px;
+            }
+
+            .a a {
+                display: contents;
+                text-align: center;
+                font-size: 15px;
+                margin-left: 2%;
+            }
+
+            header {
+                font-size: 15px;
+            }
+
+            .text {
+                border-radius: 20px;
+                margin-left: 2%;
+                margin-right: 2%;
+                font-size: 17px;
+                margin-top: 9%;
+            }
+
+            main h3 {
+                word-spacing: 3px;
+            }
+
+            .courses {
+                padding-left: 35px;
+                padding-right: 60px;
+            }
+
+            .upper {
+                height: 215px;
+            }
+
+            .ppp {
+                font-size: 18px;
+            }
+
+        }
+
+        @media (min-width:320px) and (max-width:362px) {
+
+            ul li {
+                word-spacing: -1%;
+                width: 15%;
+                margin: 0px;
+                border: 1px solid white;
+
+
+                font-size: 10px;
+            }
+
+            ul {
+                width: 100%;
+                white-space: nowrap;
+            }
+
+            nav {
+                margin-top: 10%;
+                margin-left: -5%;
+                word-spacing: 5px;
+            }
+
+            ul a,
+            .b,
+            .c,
+            .d {
+                white-space: nowrap;
+                margin-left: -6px;
+                padding-right: 30px;
+                font-size: 13px;
+            }
+
+            .a a {
+                margin-left: 2%;
+            }
+
+            header {
+                font-size: 13px;
+            }
+
+            .text {
+                border-radius: 20px;
+                margin-left: 2%;
+                margin-right: 2%;
+                font-size: 17px;
+            }
+
+            main h3 {
+                word-spacing: 3px;
+            }
+
+            .courses {
+                padding-left: 35px;
+                padding-right: 0px;
+            }
+
+            html {
+                width: 116%;
+                margin-right: -2%;
+            }
+
+            footer {
+                display: block;
+                margin-bottom: -34%;
+                width: 103%;
+                position: fixed;
+                bottom: 16%;
+            }
+
+        }
+
+        @media (min-width:768px) and (max-width:1255px) {
+            ul li {
+                width: 12%;
+                margin: 3px;
+                border: 2px solid white;
+
+
+                font-size: 10px;
+            }
+
+            ul {
+                width: 100%;
+                white-space: nowrap;
+            }
+
+            nav {
+                margin-top: 5%;
+                margin-left: 8%;
+                word-spacing: 15px;
+            }
+
+            ul a,
+            .a,
+            .b,
+            .c,
+            .d {
+                word-spacing: 1px;
+                width: 45px;
+                white-space: nowrap;
+                margin-left: -6px;
+                padding-right: 30px;
+                font-size: 16px;
+            }
+
+            .a a {
+                padding-left: 10px;
+                display: inline-block;
+                text-align: center;
+
+                font-size: 16px;
+                margin-left: 2%;
+            }
+
+            header {
+                font-size: 15px;
+            }
+
+            .text {
+                border-radius: 20px;
+                margin-left: 2%;
+                margin-right: 2%;
+                font-size: 17px;
+                margin-top: 8%;
+            }
+
+            main h3 {
+                word-spacing: 3px;
+                font-size: 25px;
+            }
+
+            .courses {
+                padding-left: 30px;
+                padding-right: 70px;
+            }
+
+
+
+            .upper {
+                height: 215px;
+            }
+
+            .ppp {
+                font-size: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="upper">
+
+        <header>
+            <h1>Personal Course Organizer</h1>
+        </header>
+        <nav>
+            <div>
+
+                <ul class="link">
+                    <li class="a">
+                        <a href="project/home.html">Home</a>
+                    </li>
+                    <li class=" b"><a href="project/My Courses.html">My Courses</a>
+                    </li>
+                    <li class="c"><a href="project/Add Course.html">Add Course</a></li>
+                    <li class="d"><a href="project/Contact Us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <main class="top">
+        <div class="text">
+
+            <h3>Welcome to Your Course Organizer</h3>
+            <section>
+                <p class="ppp">Iam Ahmed Magdy From Helwan University.</p>
+                <P class="ppp">Manage your courses, track details and stay organized with easily.
+                </P>
+                <button class="courses" value="view my courses">
+                    <li class="b"><a href="project/My Courses.html">view My Courses</a></li>
+                </button>
+            </section>
+        </div>
+    </main>
+    <div class="foot">
+
+        <footer>
+            <p>&copy;2026 Personal Course Organizer </p>
+        </footer>
+    </div>
+</body>
+
+</html>

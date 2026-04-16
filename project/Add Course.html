@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Course Organizer</title>
+    <link rel="stylesheet" href="../bbbb.css">
+    <style>
+        @media (min-width:589px) and (max-width:768px) {
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-left: 0%;
+            }
+
+            ul li {
+                margin: 10px;
+                width: 12%;
+            }
+
+            .upper {
+                width: 102%;
+            }
+
+            div label {
+                position: static;
+            }
+
+            form div {
+                height: 45px;
+            }
+
+            .add {
+                margin-left: 70px;
+                margin-top: 5px;
+                height: 510px;
+                width: 80%;
+            }
+
+            .button {
+                margin-top: 3%;
+            }
+
+        }
+
+        @media (min-width:400px) and (max-width:426px) {
+            html {
+                width: 105%;
+            }
+
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-left: -5%;
+            }
+
+            ul li {
+                margin: 10px;
+                width: 14%;
+            }
+
+            .upper {
+                width: 110%;
+            }
+
+            div label {
+                position: static;
+            }
+
+            form div {
+                height: 52px;
+            }
+
+            .add {
+                width: 99%;
+                margin-left: 30px;
+                margin-top: 40px;
+                height: 521px;
+            }
+        }
+
+        @media (min-width:426px) and (max-width:589px) {
+            html {
+                width: 105%;
+            }
+
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-left: -5%;
+            }
+
+            ul li {
+                margin: 10px;
+                width: 14%;
+            }
+
+            .upper {
+                width: 110%;
+            }
+
+            div label {
+                position: static;
+            }
+
+            form div {
+                height: 52px;
+            }
+
+            .add {
+                width: 99%;
+                margin-left: 30px;
+                margin-top: 40px;
+                height: 521px;
+            }
+        }
+
+        @media (max-width:400px) {
+
+            html {
+                width: 105%;
+            }
+
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-left: -5%;
+            }
+
+            ul li {
+                margin: 0px;
+                width: 18%;
+            }
+
+            .upper {
+                width: 120%;
+            }
+
+            div label {
+                position: static;
+            }
+
+            form div {
+                height: 52px;
+            }
+
+            .add {
+                width: 100%;
+                margin-left: 38px;
+                margin-top: 78px;
+            }
+
+        }
+
+        @media (min-width:768px) and (max-width:1024px) {
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-left: 0%;
+            }
+
+            ul li {
+                margin: 10px;
+                width: 12%;
+            }
+
+            .upper {
+                width: 102%;
+            }
+
+            div label {
+                position: static;
+            }
+
+            form div {
+                height: 45px;
+            }
+
+            .add {
+                margin-left: 110px;
+                margin-top: 0px;
+                height: 520px;
+                width: 80%;
+            }
+
+            .button {
+                margin-top: 2%;
+            }
+
+            form input {
+                height: 35px;
+            }
+
+            .but {
+                height: 70px;
+            }
+        }
+
+        @media (min-width:1025px) {
+            form input {
+                margin-top: 1%;
+            }
+
+            .button {
+                margin-top: 5%;
+            }
+
+            .lab4 {
+                position: static;
+            }
+
+            .lab3 {
+                position: static;
+            }
+
+            .lab2 {
+                position: static;
+            }
+
+            .lab1 {
+                position: static;
+            }
+
+            form div {
+                height: 35px;
+                padding-left: 35px;
+            }
+
+            div label {
+                left: 225px;
+            }
+
+            .add {
+                height: 500px;
+                margin-top: 10px;
+                width: 80%;
+                margin-left: 160px;
+            }
+
+            .but {
+                margin-top: 1%;
+                height: 70px;
+            }
+
+            .button {
+                margin-top: 4%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="upper">
+
+        <header>
+            <h1>Add course</h1>
+        </header>
+        <nav>
+            <div>
+
+                <ul class="link">
+                    <li class="a"><a href="./home.html">Home</a></li>
+                    <li class="b"><a href="./My Courses.html">My Courses</a></li>
+                    <li class="c"><a href="./Add Course.html">Add Course</a></li>
+                    <li class="d"><a href="./Contact Us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <main class="add">
+        <h2 class="header">Add Course</h2>
+        <section>
+            <form>
+                <div>
+                    <label class="lab1">Course Name</label>
+                    <br>
+                    <input type="text" required>
+                </div>
+                <div>
+                    <label class="lab2">Instructor</label>
+                    <br>
+                    <input type="text" required>
+                </div>
+                <div>
+                    <label class="lab3">Credit Hours</label>
+                    <br>
+                    <input type="number" required>
+                </div>
+                <div>
+                    <label class="lab4">Notes</label>
+                    <br>
+                    <textarea class="but" type="text"></textarea>
+                </div>
+                <div>
+                    <button class="button">add course</button>
+
+            </form>
+        </section>
+    </main>
+    <div>
+
+        <footer class="foot">
+            <p>&copy;2026 Personal Course Organizer </p>
+        </footer>
+    </div>
+</body>
+
+</html>

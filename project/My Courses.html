@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Course Organizer</title>
+    <link rel="stylesheet" href="../bbbb.css">
+    <style>
+        /* .. responsive .. */
+        @media (min-width:1000px) and (max-width:1025px) {
+            nav {
+                white-space: nowrap;
+            }
+        }
+
+        @media (min-width:625px) and (max-width:1000px) {
+            table th {
+                font-size: 18px;
+            }
+
+            table {
+                width: 98%;
+                margin-top: 30px;
+                margin-left: 8px;
+                font-size: 15px;
+            }
+
+            nav {
+                margin-left: 1%;
+                white-space: nowrap;
+            }
+
+            ul li {
+                font-size: 16px;
+                margin: 3%;
+                width: 20%;
+
+            }
+        }
+
+        @media (min-width:561px) and (max-width:624px) {
+            .upper {
+                margin-right: -1%;
+            }
+
+            table td {
+                white-space: nowrap;
+                height: 30px;
+            }
+
+            table {
+                margin-left: 5px;
+                height: 315px;
+                font-size: 15px;
+                margin-top: 25px;
+                width: 100%;
+            }
+
+            table th {
+                white-space: nowrap;
+                font-size: 15px;
+            }
+
+            nav {
+                margin-left: -4%;
+                white-space: nowrap;
+            }
+
+            ul li {
+                font-size: 16px;
+                margin: 3%;
+                width: 20%;
+
+            }
+
+
+
+        }
+
+        @media (min-width:517px) and (max-width:560px) {
+            .upper {
+                margin-right: -10%;
+            }
+
+            table td {
+                white-space: nowrap;
+                height: 30px;
+            }
+
+            table {
+                margin-left: 4px;
+                height: 315px;
+                font-size: 15px;
+                margin-top: 25px;
+                width: 109%;
+            }
+
+            table th {
+                white-space: nowrap;
+                font-size: 15px;
+            }
+
+            nav {
+                margin-left: -4%;
+                white-space: nowrap;
+            }
+
+            ul li {
+                font-size: 16px;
+                margin: 3%;
+                width: 20%;
+
+            }
+
+
+
+        }
+
+
+        @media (max-width:325px) {
+            h1 {
+                margin-left: 15%;
+            }
+
+            header {
+                margin-right: -70%;
+            }
+
+            ul li {
+                word-spacing: -1px;
+                margin: 0px;
+                font-size: 20px;
+                width: 27%;
+            }
+
+            html {
+                width: 108%;
+            }
+
+            .upper {
+                height: 220px;
+                padding-right: 362px;
+                width: 100%;
+            }
+
+            table {
+                white-space: nowrap;
+                margin-left: 0px;
+                width: 133%;
+                font-size: 20px;
+                height: 430px;
+            }
+
+            nav {
+                justify-content: center;
+                width: 89%;
+                display: flex;
+                white-space: nowrap;
+                margin-left: 30%;
+            }
+
+            .hhh {
+                width: 100%;
+                margin-left: 50%;
+            }
+
+            table th {
+                font-size: 20px;
+            }
+
+            footer {
+                position: fixed;
+            }
+
+            ul a {
+                margin-right: 10%;
+            }
+
+
+        }
+
+        @media (min-width:325px) and (max-width:376px) {
+            header {
+                margin-right: -70%;
+            }
+
+            ul li {
+                word-spacing: -1%;
+                margin: 0px;
+                font-size: 20px;
+                width: 27%;
+            }
+
+            html {
+                width: 108%;
+            }
+
+            .upper {
+                height: 220px;
+                padding-right: 384px;
+                width: 100%;
+            }
+
+            table {
+                white-space: nowrap;
+                margin-left: 30px;
+                width: 133%;
+                font-size: 20px;
+                height: 430px;
+            }
+
+            nav {
+                justify-content: center;
+                width: 89%;
+                display: flex;
+                white-space: nowrap;
+                margin-left: 23%;
+            }
+
+            .hhh {
+                width: 100%;
+                margin-left: 50%;
+            }
+
+            table th {
+                font-size: 20px;
+            }
+
+            footer {
+                position: fixed;
+            }
+
+            h1 {
+                margin-left: 10%;
+            }
+
+            ul a {
+                margin-right: 10%;
+            }
+
+        }
+
+        @media (min-width:413px) and (max-width:516px) {
+            h1 {
+                margin-left: 55%;
+            }
+
+            footer p {
+                padding-top: 13px;
+                margin-top: 0%;
+            }
+
+            footer {
+                height: 41px;
+                width: 133%;
+
+            }
+
+            .upper {
+                padding-right: 251px;
+                padding-bottom: 15px;
+                width: 100%;
+            }
+
+            ul li {
+                word-spacing: -1%;
+                margin: 0px;
+                padding: 13px;
+                width: 30%;
+                font-size: 20px;
+            }
+
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-top: 7%;
+                margin-left: -2%;
+            }
+
+            .hhh {
+                font-size: 30px;
+                margin-left: 50%;
+            }
+
+            table {
+
+                font-size: 20px;
+                width: 140%;
+                height: 440px;
+                margin-left: 35px;
+            }
+
+            table th {
+                font-size: 21px;
+            }
+
+            footer {
+                height: 45px;
+                position: fixed;
+                bottom: 0px;
+            }
+
+            footer p {
+                font-size: 25px;
+                margin-right: 25%;
+                padding-top: 8px;
+                margin-top: 0%;
+            }
+
+            table td {
+                height: 60px;
+            }
+
+            ul a {
+                margin-right: 10%;
+            }
+        }
+
+
+        @media (min-width:377px) and (max-width:412px) {
+            h1 {
+                margin-left: 50%;
+            }
+
+            footer p {
+                padding-top: 13px;
+                margin-top: 0%;
+            }
+
+            footer {
+                height: 41px;
+                width: 133%;
+
+            }
+
+            .upper {
+                padding-right: 219px;
+                padding-bottom: 15px;
+                width: 100%;
+            }
+
+            ul li {
+                margin: 0px;
+                padding: 13px;
+                width: 30%;
+                font-size: 20px;
+            }
+
+            nav {
+                width: 100%;
+                white-space: nowrap;
+                margin-top: 7%;
+                margin-left: -3%;
+            }
+
+            .hhh {
+                font-size: 30px;
+                margin-left: 45%;
+            }
+
+            table {
+                font-size: 20px;
+                width: 154%;
+                height: 400px;
+                margin-left: -2px;
+            }
+
+            table th {
+                font-size: 21px;
+            }
+
+            footer {
+                height: 45px;
+                position: fixed;
+                bottom: 0px;
+            }
+
+            footer p {
+                font-size: 25px;
+                margin-right: 25%;
+                padding-top: 8px;
+                margin-top: 0%;
+            }
+
+            ul a {
+                margin-right: 10%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="upper">
+
+        <header>
+            <h1>My Courses</h1>
+        </header>
+        <nav>
+            <div>
+
+                <ul class="link">
+                    <li class="a"><a href="./home.html">Home</a></li>
+                    <li class="b"><a href="./My Courses.html">My Courses</a></li>
+                    <li class="c"><a href="./Add Course.html">Add Course</a></li>
+                    <li class="d"><a href="./Contact Us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <main>
+
+        <section>
+            <h3 class="hhh">Course List</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Instructor</th>
+                        <th>Credit Hours</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>math</td>
+                        <td>Dr.Ahmed</td>
+                        <td>3</td>
+                        <td>derivatives and integrations</td>
+                    </tr>
+                    <tr>
+                        <td>Physics</td>
+                        <td>Dr.Abdelrahman</td>
+                        <td>3</td>
+                        <td>Scientific experiments </td>
+                    </tr>
+                    <tr>
+                        <td>programming-1</td>
+                        <td>Dr.Amr</td>
+                        <td>3</td>
+                        <td>c-language</td>
+                    </tr>
+                    <tr>
+                        <td>statistics-1</td>
+                        <td>Dr.Magdy</td>
+                        <td>3</td>
+                        <td>probabilities</td>
+                    </tr>
+                    <tr>
+                        <td>information system</td>
+                        <td>Dr.Manal</td>
+                        <td>3</td>
+                        <td>DataBase</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <div>
+
+        <footer class="foot">
+            <p>&copy;2026 Personal Course Organizer </p>
+        </footer>
+    </div>
+</body>
+
+</html>
